@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="top-nav">
+    <header>
+      <a href="#home">
+        <img src="logo.png" alt="Learn Loop Logo" class="logo-img">
+      </a>
+    </header>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#media">Watch/Listen</a></li>
+        <li><a href="#resources">Resources</a></li>
+      </ul>
+    </nav>
+    <button class="sign-btn bn20">Sign in</button>
+  </section>
+
+  <main id="home">
+    <article class="hero">
+      <div class="hero-text">
+        <h1>Build Full-Stack JavaScript Apps.</h1>
+        <p>Go from writing your first lines of JavaScript to running scalable Node.js backends. Follow structured roadmaps and watch hands-on tutorials.</p>
+        <a href="#courses" class="primary-btn">Explore JS Courses</a>
+      </div>
+      <figure class="hero-image">
+        <img src="code.jpg" alt="JavaScript code displayed on a laptop screen" />
+        <figcaption>Fig: 1.1  Modern JavaScript Development</figcaption>
+      </figure>
+    </article>
+
+    <section id="courses" class="basics">
+      <div>
+        <article>
+          <h2>String Interpolation with Template Literals</h2>
+          <p>JS Basics</p>
+          <small>Description: Combine variables cleanly inside strings using backticks (`) instead of +.</small>
+          <br>
+          <strong>Code:</strong>
+          <div class="snnipet">
+            const studentName = "YOUR_NAME";
+            <br>
+            const moduleCount = 4;
+            <br>
+            const message = `Welcome back, ${studentName}! You have ${moduleCount} JS modules left.`;
+            <br>
+            console.log(message);
+          </div>
+        </article>
+      </div>
+
+      <div>
+        <article>
+          <h2>Filter &amp; Transform Arrays</h2>
+          <p>Arrays</p>
+          <small>Description: Extract completed lessons and create a clean list of titles in two lines.</small>
+          <br>
+          <strong>Code:</strong>
+          <div class="snnipet">
+            const lessons = [
+            <br>
+            { title: "Variables", done: true },
+            <br>
+            { title: "DOM Events", done: false },
+            <br>
+            { title: "Async JS", done: true }
+            <br>
+            ];
+            <br>
+            const completed = lessons
+            <br>
+            .filter(item =&gt; item.done)
+            <br>
+            .map(item =&gt; item.title);
+            <br>
+            console.log(completed); // ["Variables", "Async JS"]
+          </div>
+        </article>
+      </div>
+
+      <div>
+        <article>
+          <h2>Toggle Dark Mode or Active State</h2>
+          <p>DOM</p>
+          <small>Description: Select a button and toggle a CSS class on the page when clicked.</small>
+          <br>
+          <strong>Code:</strong>
+          <div class="snnipet">
+            const toggleBtn = 
+            <br>
+            document.querySelector("#theme-btn");
+            <br>
+            toggleBtn.addEventListener("click", () =&gt; {
+              <br>
+            document.body.classList.toggle("dark-theme");
+            <br>
+          });
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside id="resources" class="tutorials">
+      <h2>Tutorial on how to download VS code</h2>
+      <div>
+        <a href="https://youtu.be/wU7IQLIOwoo?si=82x9UyWvymp2XYxH" target="_blank">Windows</a>
+        <a href="https://youtu.be/DA03DODTP5w?si=H9-1eNWYA30eNlkD" target="_blank">Mac OS</a>
+      </div>
+    </aside>
+
+    <section id="media" class="audio">
+      <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+      </audio>
+    </section>
+
+    <section id="video" class="video">
+      <video controls width="640">
+        <source src="video.webm" type="video/webm">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#home">
+          <img src="logo.png" alt="Learn Loop Logo" class="footer-logo" />
+        </a>
+        <p>Your student hub for mastering modern JavaScript and Node.js backends.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#media">Watch/Listen</a></li>
+          <li><a href="#resources">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Learning Tracks</h4>
+        <ul>
+          <li><a href="#courses">JavaScript ES6+</a></li>
+          <li><a href="#video">Node.js</a></li>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">MDN JS Docs</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Learn Loop. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
