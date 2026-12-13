@@ -178,6 +178,46 @@ main {
   margin-top: auto;
 }
 
+/* UPDATED PHP TASK SECTIONS (Beginner Courses & Courses at a Glance) */
+#beginner-courses > h2 {
+  grid-column: 1 / -1;
+  font-size: 24px;
+}
+
+#beginner-courses > div:nth-child(3) {
+  grid-column: auto;
+}
+
+#beginner-courses h3 {
+  font-size: 19px;
+}
+
+#course-overview {
+  display: block;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  border-top: 5px solid #2a9d8f;
+}
+
+#course-overview h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+#course-overview ul {
+  margin: 0 0 15px 20px;
+}
+
+#course-overview li {
+  margin-bottom: 6px;
+}
+
+#course-overview p {
+  display: inline-block;
+  margin-top: 5px;
+}
+
 /* TUTORIALS */
 .tutorials {
   background-color: #e9f5f3;
