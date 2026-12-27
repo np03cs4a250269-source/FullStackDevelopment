@@ -1,0 +1,519 @@
+/* Colors: teal #2a9d8f, orange #f4a261, red-orange #e76f51, dark blue #264653 */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Arial, sans-serif;
+  background-color: #f4f7f6;
+  color: #222;
+  line-height: 1.6;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* NAVBAR */
+.top-nav {
+  background-color: #fff;
+  border-bottom: 3px solid #2a9d8f;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo-img {
+  width: 80px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #222;
+}
+
+.navbar a:hover {
+  color: #2a9d8f;
+}
+
+.sign-btn {
+  background-color: #2a9d8f;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.sign-btn:hover {
+  background-color: #21796e;
+}
+
+/* MAIN AND HERO */
+main {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 50px;
+  background-color: #e9f5f3;
+  border-radius: 20px;
+  padding: 35px;
+}
+
+.hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.hero-text h1 {
+  font-size: 38px;
+  line-height: 1.2;
+}
+
+.primary-btn {
+  text-decoration: none;
+  background-color: #f4a261;
+  color: #222;
+  padding: 10px 22px;
+  border-radius: 20px;
+}
+
+.primary-btn:hover {
+  background-color: #e76f51;
+  color: #fff;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 5px solid #fff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-image figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+}
+
+/* SEARCH AND FILTER */
+.search-form {
+  background-color: #e9f5f3;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-form input,
+.search-form select {
+  padding: 8px 14px;
+  border: 1px solid #c7dad6;
+  border-radius: 20px;
+  background-color: #fff;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.search-form button {
+  background-color: #2a9d8f;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background-color: #21796e;
+}
+
+.search-form a {
+  color: #264653;
+  text-decoration: none;
+}
+
+/* RESOURCE CARDS */
+.basics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  border-top: 5px solid #2a9d8f;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.basics > div:nth-child(2n) .card {
+  border-top-color: #f4a261;
+}
+
+.basics > div:nth-child(3n) .card {
+  border-top-color: #e76f51;
+}
+
+/* if the last card is alone on its row, let it fill the whole row */
+.basics > div:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.card h2 {
+  font-size: 19px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #e9f5f3;
+}
+
+.card-tag {
+  align-self: flex-start;
+  background-color: #ffe8a3;
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: 10px;
+}
+
+.card-link a {
+  color: #2a9d8f;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.card-link a:hover {
+  text-decoration: underline;
+}
+
+.card-actions {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+  display: flex;
+  gap: 10px;
+}
+
+.card-actions a {
+  text-decoration: none;
+  font-size: 13px;
+  padding: 5px 14px;
+  border-radius: 15px;
+  background-color: #e9f5f3;
+  color: #2a9d8f;
+}
+
+.card-actions a:hover {
+  background-color: #2a9d8f;
+  color: #fff;
+}
+
+/* CODE SNIPPET BOX */
+.snnipet {
+  background-color: #264653;
+  color: #fff;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+/* PAGINATION */
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+
+.pagination a {
+  text-decoration: none;
+  background-color: #fff;
+  color: #264653;
+  border: 1px solid #c7dad6;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.pagination a:hover {
+  background-color: #2a9d8f;
+  color: #fff;
+}
+
+/* TUTORIALS */
+.tutorials {
+  background-color: #e9f5f3;
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tutorials div {
+  display: flex;
+  gap: 10px;
+}
+
+.tutorials a {
+  text-decoration: none;
+  background-color: #2a9d8f;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.tutorials a:hover {
+  background-color: #21796e;
+}
+
+/* AUDIO AND VIDEO */
+.audio,
+.video {
+  background-color: #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.audio audio,
+.video video {
+  width: 100%;
+  max-width: 640px;
+}
+
+/* ADD, EDIT AND DELETE PAGES */
+body > nav {
+  background-color: #fff;
+  border-bottom: 3px solid #2a9d8f;
+  padding: 15px 40px;
+  margin-bottom: 25px;
+}
+
+body > nav a {
+  color: #222;
+  text-decoration: none;
+}
+
+body > nav a:hover {
+  color: #2a9d8f;
+}
+
+body > h1,
+body > form,
+body > p {
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+body > form {
+  background-color: #fff;
+  border-top: 5px solid #2a9d8f;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+}
+
+body > form input[type="text"],
+body > form input[type="number"],
+body > form input[type="password"],
+body > form textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #c7dad6;
+  border-radius: 8px;
+}
+
+body > form textarea {
+  font-family: "Courier New", monospace;
+}
+
+body > form button {
+  background-color: #2a9d8f;
+  color: #fff;
+  border: none;
+  padding: 9px 22px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+body > form button:hover {
+  background-color: #21796e;
+}
+
+body > form a {
+  margin-left: 10px;
+  color: #264653;
+}
+
+/* ERROR MESSAGES */
+.errors,
+.error {
+  max-width: 600px;
+  margin: 16px auto;
+  padding: 12px 20px;
+  background-color: #fdecea;
+  color: #b42318;
+  border-left: 5px solid #e76f51;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.errors {
+  list-style: none;
+}
+
+/* FOOTER */
+.site-footer {
+  background-color: #264653;
+  border-top: 5px solid #f4a261;
+  color: #ddd;
+  padding: 40px 20px 20px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-brand {
+  max-width: 280px;
+}
+
+.footer-logo {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+.footer-links h4 {
+  color: #f4a261;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #f4a261;
+}
+
+.footer-bottom {
+  max-width: 1050px;
+  margin: 30px auto 0;
+  padding-top: 15px;
+  border-top: 1px solid #3d6070;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .top-nav,
+  .hero,
+  .tutorials,
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    align-items: center;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .basics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body > form {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+}
